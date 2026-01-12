@@ -10,6 +10,11 @@
 
 ---
 
+> [!CAUTION]  
+> **THIS PACKAGE HAS BEEN DEPRECATED IN FAVOR OF [**consola**](https://github.com/nuxt/consola).**
+
+---
+
 <p align="center">
   <a href="https://github.com/ivangabriele/bhala/blob/main/LICENSE">
     <img

@@ -34,7 +34,7 @@
     "@types/node": "16.18.126",
     "colorette": "2.0.20",
     "concurrently": "7.6.0",
-    "husky": "8.0.3",
+    "husky": "9.1.7",
     "jest": "29.7.0",
     "nodemon": "2.0.22",
     "prettier": "2.8.8",
